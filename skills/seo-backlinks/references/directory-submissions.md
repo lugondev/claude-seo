@@ -211,3 +211,4 @@ Try free at [website] or schedule demo.
 - **Organic Traffic:** 5-10% lift from directory referrals
 - **Domain Authority:** 2-5 point increase over 6 months
 - **Brand Searches:** increased branded search volume
+| RankInPublic | https://rankinpublic.xyz/api/agent/submit | 55 | Dofollow (free w/ badge or social post) | Zero-auth REST API & Streamable HTTP MCP (`https://rankinpublic.xyz/api/mcp`) for AI agents |
